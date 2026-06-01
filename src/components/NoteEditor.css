@@ -1,0 +1,66 @@
+.note-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.note-editor-title {
+  font-family: var(--sans);
+  font-size: 16px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.note-editor-title:focus {
+  border-color: var(--accent);
+}
+
+.note-editor-body {
+  font-family: var(--sans);
+  font-size: 16px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+  resize: vertical;
+  min-height: 100px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.note-editor-body:focus {
+  border-color: var(--accent);
+}
+
+.note-editor-save {
+  align-self: flex-end;
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.note-editor-save:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.note-editor-save:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
